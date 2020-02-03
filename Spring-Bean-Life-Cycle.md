@@ -20,6 +20,59 @@ InitializingBean and DisposableBean callback interfaces : Implement these interf
 
 *Aware interfaces for specific behavior
 
+public class DemoBean implements ApplicationContextAware,
+        ApplicationEventPublisherAware, BeanClassLoaderAware, BeanFactoryAware,
+        BeanNameAware, LoadTimeWeaverAware, MessageSourceAware,
+        NotificationPublisherAware, ResourceLoaderAware
+{
+    @Override
+    public void setResourceLoader(ResourceLoader arg0) {
+        // TODO Auto-generated method stub
+    }
+ 
+    @Override
+    public void setNotificationPublisher(NotificationPublisher arg0) {
+        // TODO Auto-generated method stub
+ 
+    }
+ 
+    @Override
+    public void setMessageSource(MessageSource arg0) {
+        // TODO Auto-generated method stub
+    }
+ 
+    @Override
+    public void setLoadTimeWeaver(LoadTimeWeaver arg0) {
+        // TODO Auto-generated method stub
+    }
+ 
+    @Override
+    public void setBeanName(String arg0) {
+        // TODO Auto-generated method stub
+    }
+ 
+    @Override
+    public void setBeanFactory(BeanFactory arg0) throws BeansException {
+        // TODO Auto-generated method stub
+    }
+ 
+    @Override
+    public void setBeanClassLoader(ClassLoader arg0) {
+        // TODO Auto-generated method stub
+    }
+ 
+    @Override
+    public void setApplicationEventPublisher(ApplicationEventPublisher arg0) {
+        // TODO Auto-generated method stub
+    }
+ 
+    @Override
+    public void setApplicationContext(ApplicationContext arg0)
+            throws BeansException {
+        // TODO Auto-generated method stub
+    }
+}
+
 Custom init() and destroy() methods in bean configuration file : If we use xml confguration is used include init-method and destroy-method in bean definition
 
 @PostConstruct and @PreDestroy annotations 
