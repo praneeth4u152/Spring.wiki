@@ -5,5 +5,6 @@ When Bean is no longer required Bean Factory is responsible to destroy the bean 
 
 We have some call back methods to do operation during lifecycle of bean
 
-Post Initialiazaton
-Pre Destruction callback methods
+Post Initialiazaton callback methods
+
+Pre-Destruction callback methods
