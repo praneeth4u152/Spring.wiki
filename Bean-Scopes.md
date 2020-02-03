@@ -8,3 +8,5 @@ Session : Bean is valid for one particular session i.e., user login
 
 @Scope(ConfigurablBeanFactory.Scope_prototype)
 
+
+proxyMode
