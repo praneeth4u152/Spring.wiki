@@ -15,3 +15,11 @@ Dependency Injection  : All dependencies of a Object gets loaded automatically i
 @Component,@Bean,@Service : Specifies Spring that it should be treated as a bean to be inialized by IOC container .
 
 @Scope : Defines scope of the bean , to be mentione on top of the class .
+
+Autowiring can be done with
+
+By Type
+
+By Name
+
+@Qualifier,@Primary
