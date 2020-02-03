@@ -1,0 +1,1 @@
+https://examples.javacodegeeks.com/wp-content/uploads/2019/01/project-spring-bean-lifecycle-flowchart-architecture-guide-img1.jpeg.webp
